@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora | Modern E-Commerce</title>
+    <meta name="description" content="Discover premium products at Nexora.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Nexora.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="orders.html" class="auth-link hidden">Orders</a>
+                    <a href="liked.html" class="auth-link hidden">Liked ❤️</a>
+                    <a href="cart.html" class="auth-link hidden">Cart 🛒</a>
+                    <span class="auth-link hidden" style="margin-left:1.5rem; color: var(--accent);">Hi, <span id="user-name"></span>!</span>
+                    <a href="#" id="logout-btn" class="auth-link hidden">Logout</a>
+                    <a href="login.html" class="guest-link auth-btn">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="hero-section" class="hero-welcome hidden">
+            <h1 class="hero-title">Hello, <span id="hero-name" class="hero-name"></span>!</h1>
+            <p class="section-subtitle">What would you like to explore today?</p>
+        </div>
+        
+        <div id="default-hero" class="hero-welcome">
+            <h1 class="hero-title">Discover <span class="hero-name">Future</span> Web</h1>
+            <p class="section-subtitle">Explore a world of endless possibilities.</p>
+        </div>
+        
+        <div class="category-bar" id="category-bar">
+            <button class="cat-btn active" data-cat="All">All</button>
+            <button class="cat-btn" data-cat="Mobiles">Mobiles</button>
+            <button class="cat-btn" data-cat="Dresses">Dresses</button>
+            <button class="cat-btn" data-cat="Accessories">Accessories</button>
+            <button class="cat-btn" data-cat="Home Appliances">Appliances</button>
+            <button class="cat-btn" data-cat="Footwear">Footwear</button>
+            <button class="cat-btn" data-cat="Gadgets">Gadgets</button>
+        </div>
+
+        <div id="loader" class="loader"></div>
+        <div id="error-container" class="error-msg text-center hidden"></div>
+        <div class="grid" id="products-container">
+            <!-- Products injected here -->
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

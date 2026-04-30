@@ -1,0 +1,18 @@
+[33mcommit 7089cb743a6d24a10b17e20331e385d1bb19a2de[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Merge: c0536ef 7a0353c
+Author: unknown <your-email@gmail.com>
+Date:   Mon Apr 20 15:09:07 2026 +0530
+
+    Fixed merge conflict
+
+[33mcommit c0536efa7c69c48e00729ed8ff6b9cfb628cd79f[m
+Author: Kavibharathi1307 <gkavibharathigurusami@gmail.com>
+Date:   Mon Apr 20 14:27:06 2026 +0530
+
+    Initial commit - E-commerce project
+
+[33mcommit 7a0353c2335ad347a5e2c4c9ded8bdd86e0fe714[m
+Author: Logeshwarivenkatesh <logeshwarivenkatesh435@gmail.com>
+Date:   Mon Apr 20 14:17:11 2026 +0530
+
+    Initial commit

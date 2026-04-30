@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Nexora</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Nexora.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="orders.html" class="auth-link hidden">Orders</a>
+                    <a href="liked.html" class="auth-link hidden">Liked ❤️</a>
+                    <a href="cart.html" class="auth-link hidden">Cart 🛒</a>
+                    <span class="auth-link hidden" style="margin-left:1.5rem; color: var(--accent);">Hi, <span id="user-name"></span>!</span>
+                    <a href="#" id="logout-btn" class="auth-link hidden">Logout</a>
+                    <a href="login.html" class="guest-link auth-btn">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 4rem 0;">
+        <div style="margin-bottom: 3rem;">
+            <a href="index.html" style="text-decoration: none; color: var(--text-muted); font-weight: 600; display: flex; align-items: center; gap: 0.5rem; transition: var(--transition);">
+                <span>←</span> BACK TO EXPLORE
+            </a>
+        </div>
+        <div id="loader" class="loader"></div>
+        <div id="error-container" class="error-msg text-center hidden"></div>
+        
+        <div id="product-container" class="hidden" style="display: flex; gap: 4rem; background: var(--card-bg); padding: 3rem; border-radius: var(--radius); border: 1px solid var(--border-color); backdrop-filter: blur(20px);">
+            <div style="flex: 1; min-width: 400px;">
+                <img id="product-img" src="" alt="" style="width: 100%; height: 500px; object-fit: cover; border-radius: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.5);">
+            </div>
+            <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+                <p id="product-category" style="color: var(--accent); text-transform: uppercase; font-weight: 800; font-size: 0.85rem; letter-spacing: 3px; margin-bottom: 1.5rem;"></p>
+                <h1 id="product-title" style="font-size: 3.5rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.1;"></h1>
+                <div id="product-price" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 2rem; color: #fff;"></div>
+                <p id="product-desc" style="color: var(--text-muted); line-height: 1.8; margin-bottom: 3rem; font-size: 1.1rem;"></p>
+                <p id="product-stock" style="margin-bottom: 2rem; font-weight: 600; font-size: 0.9rem;"></p>
+                
+                <div style="display: flex; gap: 1.5rem; align-items: center;">
+                    <input type="number" id="product-qty" value="1" min="1" style="width: 100px; padding: 1.2rem; border-radius: 16px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); color: #fff; font-weight: 700; font-size: 1.1rem; text-align: center;">
+                    <div style="flex: 1; display: flex; gap: 1rem;">
+                        <button id="add-to-cart-btn" class="btn" style="flex: 1; padding: 1.2rem; font-size: 1.1rem;">ADD TO CART</button>
+                        <button id="buy-now-btn" class="btn" style="flex: 1; padding: 1.2rem; font-size: 1.1rem; background: linear-gradient(135deg, #fff, #94a3b8); color: #000;">BUY NOW</button>
+                    </div>
+                    <button id="product-like-btn" class="like-btn" style="width: 60px; height: 60px; font-size: 1.5rem;">🤍</button>
+                </div>
+                <div id="cart-msg" class="success-msg text-center hidden" style="margin-top: 1.5rem; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--success); color: var(--success);">Added to cart successfully!</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>

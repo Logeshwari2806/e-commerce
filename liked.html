@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liked Items - Nexora</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Nexora.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="orders.html" class="auth-link hidden">Orders</a>
+                    <a href="cart.html" class="auth-link hidden">Cart 🛒</a>
+                    <span class="auth-link hidden" style="margin-left:2rem;">Hi, <span id="user-name"></span>!</span>
+                    <a href="#" id="logout-btn" class="auth-link hidden">Logout</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container products">
+        <h1 class="section-title">Your Liked Items</h1>
+        <p class="section-subtitle">Products you've saved for later.</p>
+        
+        <div id="loader" class="loader"></div>
+        <div id="error-container" class="error-msg text-center hidden"></div>
+        
+        <div id="liked-container" class="grid hidden">
+            <!-- Liked items injected here -->
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/liked.js"></script>
+</body>
+</html>

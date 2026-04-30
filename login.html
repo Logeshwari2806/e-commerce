@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Nexora</title>
+    <meta name="description" content="Access your Nexora account.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav style="justify-content: center;">
+                <a href="index.html" class="logo">Nexora.</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-container" style="background: var(--card-bg); border: 1px solid var(--border-color); backdrop-filter: blur(30px); border-radius: 30px; padding: 4rem;">
+            <h1 class="form-title" id="form-title" style="font-size: 3rem; margin-bottom: 3rem; font-weight: 800;">Welcome</h1>
+            <div id="auth-error" class="error-msg text-center hidden" style="margin-bottom: 2rem; border-radius: 12px; padding: 1rem;"></div>
+            
+            <form id="auth-form">
+                <div class="form-group hidden" id="name-group">
+                    <label for="name">FULL NAME</label>
+                    <input type="text" id="name" placeholder="John Doe" style="padding: 1.2rem; background: rgba(255,255,255,0.05); border-radius: 16px;">
+                </div>
+                <div class="form-group">
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input type="email" id="email" placeholder="name@example.com" required style="padding: 1.2rem; background: rgba(255,255,255,0.05); border-radius: 16px;">
+                </div>
+                <div class="form-group">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" placeholder="••••••••" required style="padding: 1.2rem; background: rgba(255,255,255,0.05); border-radius: 16px;">
+                </div>
+                <button type="submit" class="btn" style="width: 100%; padding: 1.2rem; margin-top: 1rem;" id="submit-btn">CONTINUE</button>
+            </form>
+
+            <p class="text-center mt-2" style="font-size: 0.95rem; color: var(--text-muted); margin-top: 2rem;">
+                <span id="toggle-text">New to Nexora?</span> 
+                <a href="#" id="toggle-form" style="color: var(--accent); font-weight: 700; text-decoration: none; margin-left: 5px;">Create an account</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

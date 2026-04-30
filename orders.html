@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - Nexora</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .order-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+        .order-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--glass-shadow);
+        }
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .order-id {
+            font-weight: 600;
+            color: var(--secondary);
+        }
+        .order-date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .order-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .order-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .order-item-info {
+            flex: 1;
+        }
+        .order-total {
+            text-align: right;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 1rem;
+        }
+        .status-badge {
+            background: var(--success);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Nexora.</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="orders.html" class="auth-link hidden">Orders</a>
+                    <a href="cart.html" class="auth-link hidden">Cart 🛒</a>
+                    <span class="auth-link hidden" style="margin-left:1.5rem; color: var(--accent);">Hi, <span id="user-name"></span>!</span>
+                    <a href="#" id="logout-btn" class="auth-link hidden">Logout</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 4rem 0;">
+        <h1 class="section-title">My Order History</h1>
+        <p class="section-subtitle">Track your recent purchases and updates.</p>
+
+        <div id="loader" class="loader"></div>
+        <div id="error-container" class="error-msg text-center hidden"></div>
+
+        <div id="orders-container" class="hidden">
+            <!-- Orders injected here -->
+        </div>
+
+        <div id="no-orders" class="text-center hidden" style="padding: 4rem 0;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">📦</div>
+            <h3>No orders yet</h3>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Looks like you haven't placed any orders.</p>
+            <a href="index.html" class="btn">Start Shopping</a>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/orders.js"></script>
+</body>
+</html>
